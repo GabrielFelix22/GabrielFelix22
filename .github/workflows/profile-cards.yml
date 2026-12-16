@@ -1,0 +1,42 @@
+name: Atualizar cards do perfil
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '18 9 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'profile/config.json'
+      - 'profile/avatar.json'
+      - 'profile/icons.json'
+      - 'profile/*.mjs'
+      - '.github/workflows/profile-cards.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: npm run fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: npm run render
+      - name: Atualizar apenas arquivos gerados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/cards profile/data/github.json preview.html
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(profile): atualizar métricas públicas"
+          git push

@@ -1,0 +1,1 @@
+{"name":"gabriel-profile-cards","version":"1.0.0","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"render":"node profile/render.mjs","fetch":"node profile/fetch.mjs","test":"node --test profile/test.mjs"}}
