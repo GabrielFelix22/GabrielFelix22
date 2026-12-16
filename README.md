@@ -6,7 +6,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img alt="Tecnologias: React, TypeScript, JavaScript, Vite, Tailwind CSS, TanStack, shadcn/ui, Node.js, Express, NestJS, Prisma, PostgreSQL, MySQL, HTML5, CSS3, Next.js, JWT, REST APIs, GitHub Actions, Turborepo, Zustand, Docker, Git, GitHub, Vitest" src="profile/cards/stack-dark.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="Estatísticas públicas: Commits 325, Pull requests 1, Issues 0, Stars 0, Repositórios 58, Seguidores 3" src="profile/cards/stats-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="Estatísticas públicas: Commits 327, Pull requests 2, Issues 0, Stars 0, Repositórios 58, Seguidores 3" src="profile/cards/stats-dark.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img alt="Distribuição de linguagens" src="profile/cards/languages-dark.svg" width="100%"></picture>
 
