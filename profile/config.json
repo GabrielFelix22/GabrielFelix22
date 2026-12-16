@@ -1,0 +1,35 @@
+{
+  "username": "GabrielFelix22",
+  "name": "GABRIEL FELIX",
+  "role": "Software Developer | Full Stack",
+  "tagline": "Turning ideas into software.",
+  "location": "Guarulhos, SP · Brazil",
+  "about": [
+    {"text":"Desenvolvendo softwares corporativos na Smart Sky","date":"Atualmente"},
+    {"text":"Construindo aplicações Full Stack com React e Node.js","date":"Atualmente"},
+    {"text":"Desenvolvendo produtos de software independentes","date":"Desde 2024"},
+    {"text":"Iniciei minha trajetória profissional como desenvolvedor em 2024","date":"2024"}
+  ],
+  "stack": [
+    ["React","react"],["TypeScript","typescript"],["JavaScript","javascript"],["Vite","vite"],["Tailwind CSS","tailwindcss"],
+    ["TanStack","tanstack"],["shadcn/ui","shadcnui"],["Node.js","nodedotjs"],["Express","express"],["NestJS","nestjs"],
+    ["Prisma","prisma"],["PostgreSQL","postgresql"],["MySQL","mysql"],["HTML5","html5"],["CSS3","css"],
+    ["Next.js","nextdotjs"],["JWT","jsonwebtokens"],["REST APIs","api"],["GitHub Actions","githubactions"],["Turborepo","turborepo"],
+    ["Zustand","zustand"],["Docker","docker"],["Git","git"],["GitHub","github"],["Vitest","vitest"]
+  ],
+  "projects": [
+    {"name":"Vestiário","description":"Gestão de times de futebol amador.","tags":["React","Node.js","PostgreSQL"],"url":null,"note":"Produto independente"},
+    {"name":"Central de Futebol","description":"Placares, estatísticas e campeonatos.","tags":["React","TypeScript","PWA"],"url":"https://central-futebol.vercel.app/","note":"Aplicação web"},
+    {"name":"DevBurger","description":"Gerenciamento de pedidos e cardápios.","tags":["React","Node.js","PostgreSQL"],"url":"https://github.com/GabrielFelix22/devburger","note":"Código público"}
+  ],
+  "links": [
+    {"label":"LinkedIn","icon":"linkedin","url":"https://www.linkedin.com/in/gabrielfelix-dev"},
+    {"label":"GitHub","icon":"github","url":"https://github.com/GabrielFelix22"},
+    {"label":"Instagram","icon":"instagram","url":"https://www.instagram.com/_eufelix2/"},
+    {"label":"E-mail","icon":"mail","url":"mailto:gabriel.alves2208@gmail.com"}
+  ],
+  "footer":"Everything up-to-date",
+  "theme":"auto",
+  "animation":"premium",
+  "statisticsPeriod":"all"
+}
